@@ -27,7 +27,7 @@ jobs:
           # Options
           user: MarharytaKh
           template: classic
-          base: header, activity, community, repositories, metadata
+          base: header, activity
           config_timezone: Europe/Warsaw
           plugin_introduction: yes
           plugin_introduction_title: yes
@@ -36,6 +36,7 @@ jobs:
           plugin_languages_analysis_timeout_repositories: 7.5
           plugin_languages_categories: markup, programming
           plugin_languages_colors: github
+          plugin_languages_ignored: html, css, CMake
           plugin_languages_limit: 8
           plugin_languages_recent_categories: markup, programming
           plugin_languages_recent_days: 14
@@ -47,3 +48,5 @@ jobs:
           plugin_leetcode_limit_skills: 10
           plugin_leetcode_sections: solved
           plugin_leetcode_user: MarharytaKh
+          plugin_repositories: yes
+          plugin_repositories_order: featured, pinned, starred, random
