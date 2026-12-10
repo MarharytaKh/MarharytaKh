@@ -1,12 +1,3 @@
-# About Me
-- 3rd-year CS student in Warsaw (GPA 4.28/5)
-- Python, C++, TypeScript: 2D game in C++ (SFML), Python benchmarking of sorting and SJF scheduling
-- Web: React, Next.js, FastAPI, Node.js, Three.js, Docker
-- Data: SQL, PostgreSQL, PL/SQL, ETL, Power BI, Excel/VBA, Power Automate
-- UML and docs (Enterprise Architect, Doxygen), Git, code review, AI tools (Claude, Copilot)
-
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/marharyta-khursik) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:khursikmarharyta@gmail.com) 
+![Metrics](/github-metrics.svg)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
